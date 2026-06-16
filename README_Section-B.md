@@ -459,9 +459,9 @@ This follows the exact order required in the question.
  ---
 
 **0utput**  
-```js
-[ 'JS Book', 'React Book', 'Node Book' ]    // change in copy affect original 
-```
+
+![Screenshot](./outputs/b4-b.1.png)
+
 ---
 **Reason**
  not correct way - here `shallow` copy used (A shallow copy creates a new object , but does not create copies, change in inner object affect both copies )
@@ -488,9 +488,8 @@ console.log(cart1.items);
 ---
 **Output:**
 
-```js
-[ 'JS Book', 'React Book' ]
-```
+![Screenshot](./outputs/b4-f.1.png)
+
 ---
 **Reason:**
 Since we use deep copy so change in copy doesn't effect original 
@@ -514,9 +513,10 @@ console.log(myOrder.total);      // What prints? Should it change?
 ```
 ---
 **Output:**
-```js
-117
-```
+
+![Screenshot](./outputs/b4-b.2.png)
+
+---
 **Reason**
 becz beacuse when objects are passed  as reference by value  changing in one effects original one .
 
@@ -542,9 +542,10 @@ console.log(myOrder.total);
 ```
 ---
 **Output:**
-```js
-100
-```
+
+![Screenshot](./outputs/b4-f.2.png)
+
+---
 **Reason**
 as we creaed a shallow copy so it creates a fist level copy and cretae s new object so change in one doesn't effect original.
 
@@ -575,15 +576,9 @@ console.log(appConfig.nested.fontSize); // 20 or 14?
 ```
 ---
 **Output:** 
-```js
-Current Output:
-light
-20
 
-Expected Output:
-dark
-14
-```
+![Screenshot](./outputs/b4-b.3.png)
+
 ---
 **Reason**
 beacause Reassigning config inside the function does not change the original appConfig.
@@ -593,6 +588,12 @@ beacause Reassigning config inside the function does not change the original app
 #### Fix 3:
 
 ```js
+const defaultConfig = {
+    theme: 'dark',
+    lang: 'en',
+    nested: { fontSize: 16 }
+};
+
 function resetConfig(config) {
     config.theme = defaultConfig.theme;
     config.lang = defaultConfig.lang;
@@ -613,10 +614,9 @@ console.log(appConfig.nested.fontSize);
 
 ---
 **Output:** 
-```js
-dark  
-14 
-```
+
+![Screenshot](./outputs/b4-f.3.png)
+
 ---
 **Reason**
 Reassigning config creates a new local object and does not affect appConfig. To reset the original object, its properties must be updated directly. 
@@ -703,6 +703,7 @@ console.log("Updated User:", updatedUser);
 ---
 **Output**
 ![Screenshot](./outputs/b5.2.png)
+
 ---
 
 **Reason**
@@ -739,6 +740,7 @@ console.log("New Scores:", newScores);
 ---
 **Output**
 ![Screenshot](./outputs/b5.3.png)
+
 ---
 
 **Reason**
@@ -768,6 +770,7 @@ console.log("Reversed String:", reversedText);
 ---
 **Output**
 ![Screenshot](./outputs/b5.4.png)
+
 ---
 
 **Reason**
@@ -798,6 +801,7 @@ console.log("New Array:", newFruits);
 ---
 **Output**
 ![Screenshot](./outputs/b5.5.png)
+
 ---
 
 **Reason**
@@ -817,4 +821,5 @@ The functions use:
 - String methods
 to create new values instead of modifying existing data.
 This keeps the original arrays, objects, and strings unchanged, which is the main principle of pure functions.
+
 ---

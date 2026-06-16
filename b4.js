@@ -12,17 +12,17 @@
 
 // USe Deep copy - A copy creates new object abd recursively copies all nested objects . Chnage in one doesn't effect original 
 
-const cart1 = {
-    items : ['JS Book','React Book' ],
-    total: 150
-};
-const cart2 = {
-    ...cart1, 
-    items:[...cart1.items]       //deep copy of array
-};
-cart2.items.push('Node Book');
+// const cart1 = {
+//     items : ['JS Book','React Book' ],
+//     total: 150
+// };
+// const cart2 = {
+//     ...cart1, 
+//     items:[...cart1.items]       //deep copy of array
+// };
+// cart2.items.push('Node Book');
 
-console.log(cart1.items);
+// console.log(cart1.items);
 
 
 // Bug 2: Function mutating original 
@@ -43,17 +43,17 @@ console.log(cart1.items);
 
 // fix uses a shallow copy with spread opertaor to create a new object instead of modifying the original one. Since the object contains only primitive properties, a shallow copy is sufficient and deep copy is not required.
 
-function applyTax(order){
-    return{
-        ...order,
-        total: order.total*1.17
-    };
-}
-const myOrder ={
-    id : 1 ,
-    total: 100
-};
-console.log(myOrder.total);
+// function applyTax(order){
+//     return{
+//         ...order,
+//         total: order.total*1.17
+//     };
+// }
+// const myOrder ={
+//     id : 1 ,
+//     total: 100
+// };
+// console.log(myOrder.total);
 
 
  // Bug 3: Config reset that doesn't work
@@ -83,6 +83,12 @@ console.log(myOrder.total);
 // Fix 3:
 
 //Reassigning config creates a new local object and does not affect appConfig. To reset the original object, its properties must be updated directly. 
+
+const defaultConfig = {
+    theme: 'dark',
+    lang: 'en',
+    nested: { fontSize: 16 }
+};
 
 function resetConfig(config) {
     config.theme = defaultConfig.theme;
