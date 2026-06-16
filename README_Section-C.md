@@ -54,12 +54,7 @@ console.log('Original total:', originalCart.total);         // 450
 ```
 ----
 ### Output
-
-```html
-
-  <img src="./outputs/c1.b.png" width="700">
-
-```
+![Screenshot](./outputs/c1.b.png)
 
 ---
 
@@ -180,12 +175,7 @@ console.log(updatedCart);
 
 ### Output
 
-```html
-<p style :align="center">
-  <img src="./outputs/c1.png" width="700">
-</p>
-```
-
+![Screenshot](./outputs/c1.png)
 
 ---
 
@@ -327,12 +317,7 @@ console.log(validateUser({ name: 'Ali', email: 'ali@test.com', age: '25', passwo
 ```
 ---
 
-```html
-<p style :align="center">
-  <img src="./outputs/c2-1.png" width="700">
-</p>
-```
-
+![Screenshot](./outputs/c2-1.png)
 
 ---
 
@@ -340,22 +325,16 @@ console.log(validateUser({ name: 'Ali', email: 'ali@test.com', age: '25', passwo
 console.log(validateUser({ name: '', email: 'notanemail', age: 10, password: 'abc' }));
 
 ```
-```html
-<p style :align="center">
-  <img src="./outputs/c2-2.png" width="700">
-</p>
-```
+
+![Screenshot](./outputs/c2-2.png)
 
 ---
 
 ```js
 console.log(validateUser({ name: 'Sara',email: 'sara@x.io', age: 30, password: 'secure99', role: 'admin' }));
 ```
-```html
-<p style :align="center">
-  <img src="./outputs/c2-3.png" width="700">
-</p>
-```
+
+![Screenshot](./outputs/c2-3.png)
 
 ---
 
@@ -363,13 +342,8 @@ console.log(validateUser({ name: 'Sara',email: 'sara@x.io', age: 30, password: '
 ```js
 console.log(validateUser({ name: 'X', email: 'x@x.com', age: '17abc', password: 'hello123' }));
 ```
----
 
-```html
-<p style :align="center">
-  <img src="./outputs/c2-4.png" width="700">
-</p>
-```
+![Screenshot](./outputs/c2-4.png)
 
 ---
 
@@ -539,11 +513,7 @@ console.log(report);
 ```
 ----
 
-```html
-<p style :align="center">
-  <img src="./outputs/c3.1.png" width="700">
-</p>
-```
+![Screenshot](./outputs/c3.1.png)
 
 ----
 
@@ -555,11 +525,7 @@ console.log(getSummary(report));
 
 ---
 
-```html
-<p style :align="center">
-  <img src="./outputs/c3.2.png" width="700">
-</p>
-```
+![Screenshot](./outputs/c3.2.png)
 
 ---
 
@@ -571,11 +537,7 @@ console.log(students);
 
 ---
 
-```html
-<p style :align="center">
-  <img src="./outputs/c3.3.png" width="700">
-</p>
-```
+![Screenshot](./outputs/c3.3.png)
 
 ---
 ## Question:
