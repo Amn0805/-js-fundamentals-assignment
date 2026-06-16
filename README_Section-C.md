@@ -56,9 +56,9 @@ console.log('Original total:', originalCart.total);         // 450
 ### Output
 
 ```html
-<p style :align="center">
+
   <img src="./outputs/c1.b.png" width="700">
-</p>
+
 ```
 
 ---
