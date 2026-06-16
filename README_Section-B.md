@@ -671,6 +671,7 @@ console.log("New Cart:", newCart);
 ---
 **Output**
 ![Screenshot](./outputs/b5.1.png)
+
 ---
 
 **Reason**
@@ -738,7 +739,9 @@ console.log("Original Scores:", scores);
 console.log("New Scores:", newScores);
 ```
 ---
+
 **Output**
+
 ![Screenshot](./outputs/b5.3.png)
 
 ---
@@ -768,7 +771,9 @@ console.log("Original String:", text);
 console.log("Reversed String:", reversedText);
 ```
 ---
+
 **Output**
+
 ![Screenshot](./outputs/b5.4.png)
 
 ---
@@ -799,7 +804,9 @@ console.log("New Array:", newFruits);
 
 ```
 ---
+
 **Output**
+
 ![Screenshot](./outputs/b5.5.png)
 
 ---
